@@ -21,7 +21,7 @@
 <script setup>
 import { computed } from "vue";
 const year = new Date().getFullYear();
-const navItems = ["About", "Skills", "Projects", "Services", "Contact"];
+const navItems = ["About", "Skills", "Projects",  "Contact"];
 </script>
 
 <style scoped>

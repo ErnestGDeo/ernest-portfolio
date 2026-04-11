@@ -34,15 +34,7 @@
           Specializing in <strong>Vue.js, Laravel</strong>, and <strong>Node.js</strong> — from idea to deployment.
         </p>
 
-        <div class="hero__actions">
-          <a href="javascript:void(0)" class="hero__btn hero__btn--primary" @click="scrollTo('projects')">
-            View My Work
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="javascript:void(0)" class="hero__btn hero__btn--secondary" @click="scrollTo('services')">
-            Hire Me
-          </a>
-        </div>
+       
 
         <!-- Stats -->
         <div class="hero__stats">

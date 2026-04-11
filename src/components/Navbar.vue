@@ -24,11 +24,6 @@
             <span class="navbar__link-dot"></span>
           </a>
         </li>
-        <li>
-          <a href="javascript:void(0)" class="navbar__cta" @click="scrollTo('services')">
-            Hire Me
-          </a>
-        </li>
       </ul>
 
       <!-- Mobile Toggle -->
@@ -50,9 +45,6 @@
           @click="scrollTo(item.toLowerCase()); isOpen = false"
         >
           {{ item }}
-        </a>
-        <a href="javascript:void(0)" class="navbar__mobile-cta" @click="scrollTo('services'); isOpen = false">
-          Hire Me →
         </a>
       </div>
     </transition>
